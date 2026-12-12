@@ -1,0 +1,15 @@
+# Cloudflare Pages 响应头
+# /assets 下都是带内容指纹的静态资源（字体、CSS），可以长缓存
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+  X-Content-Type-Options: nosniff
+
+# 模板目录不进索引
+/blog/_template/*
+  X-Robots-Tag: noindex, nofollow
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin

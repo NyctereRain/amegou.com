@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blogs · Amegou</title>
+<meta name="description" content="Amegou 的开发笔记：后端、数据管道、AI 工具与工程实践。">
+<link rel="canonical" href="https://amegou.com/blog/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://amegou.com/blog/">
+<meta property="og:title" content="Blogs · Amegou">
+<meta property="og:description" content="Amegou 的开发笔记：后端、数据管道、AI 工具与工程实践。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='50' fill='%231b1a16'/><text x='50' y='67' font-size='46' fill='%23f5efe7' text-anchor='middle' font-family='Georgia'>A</text></svg>">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/base.css">
+<link rel="stylesheet" href="/assets/components.css">
+<link rel="stylesheet" href="/assets/blog.css">
+</head>
+<body>
+
+<nav class="c-nav">
+  <a class="c-nav__brand" href="/">
+    <span class="c-nav__mark">A</span>
+    Amegou
+  </a>
+  <div class="c-nav__links">
+    <a class="c-nav__link" href="/#work">Work</a>
+    <a class="c-nav__link is-active" href="/blog/">Blogs</a>
+    <a class="c-nav__link" href="/#about">About</a>
+    <a class="c-nav__link" href="/jd/">AI JD →</a>
+  </div>
+</nav>
+
+<main>
+
+  <header class="blog-hero wrap">
+    <p class="c-eyebrow" data-reveal><span class="c-eyebrow__num">01</span> Notes &amp; logs</p>
+    <h1 class="blog-hero__title" data-reveal>开发<em>笔记</em></h1>
+    <p class="lede" data-reveal style="margin-top: var(--space-8)">
+      记录踩过的坑、做过的取舍，以及那些"当时要是有人告诉我"的部分。
+      大部分来自这个站点背后的真实工程。
+    </p>
+    <div class="blog-meta" data-reveal>
+      <span>共 0 篇</span>
+      <span>不定期更新</span>
+      <a class="c-link" href="mailto:hello@amegou.com">建议一个话题</a>
+    </div>
+  </header>
+
+  <section class="section--tight wrap" style="padding-bottom: var(--space-24)">
+    <div class="posts" id="posts">
+
+      <!-- ↓↓↓ 新文章加在这里，格式：
+      <a class="post-row" href="/blog/your-slug/" data-reveal>
+        <span class="post-row__date">2026-12-20</span>
+        <div>
+          <h2 class="post-row__title">文章标题</h2>
+          <p class="post-row__desc">一句话摘要，说明这篇文章解决什么问题。</p>
+          <div class="post-row__meta">
+            <span>标签</span><span>·</span><span>约 8 分钟</span>
+          </div>
+        </div>
+        <span class="post-row__arrow" aria-hidden="true">↗</span>
+      </a>
+      -->
+
+      <div class="posts-empty" data-reveal>
+        <div class="posts-empty__mark">·  ·  ·</div>
+        <p>还没有发布。第一篇文章正在路上。</p>
+      </div>
+    </div>
+
+    <div class="blog-foot">
+      <span>写作中的选题：采集系统的幂等设计、一次 CDN 迁移、为什么我不再用 JWT</span>
+      <span>RSS 订阅即将开放</span>
+    </div>
+  </section>
+
+</main>
+
+<footer class="c-footer">
+  <div class="wrap c-footer__row">
+    <span>© <span data-year>2026</span> Amegou · amegou.com</span>
+    <span><a class="c-link" href="/">返回首页</a></span>
+  </div>
+</footer>
+
+<script src="/assets/base.js"></script>
+</body>
+</html>

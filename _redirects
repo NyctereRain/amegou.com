@@ -1,0 +1,4 @@
+# Cloudflare Pages 重定向
+
+/blog            /blog/            301
+/blog/_template  /blog/            302
