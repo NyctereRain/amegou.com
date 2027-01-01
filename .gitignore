@@ -3,3 +3,6 @@ Thumbs.db
 *.log
 .wrangler/
 node_modules/
+.edgeprof*/
+.env
+.env.local
