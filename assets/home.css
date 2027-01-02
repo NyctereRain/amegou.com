@@ -1,11 +1,24 @@
 /* 个人主页专用布局 */
 
+:root {
+  --pad: clamp(1.5rem, 6vw, 5rem);
+}
+
+/* 导航保持全宽，内容和居中的 .wrap 对齐。 */
+.c-nav {
+  padding-inline: calc(var(--pad) + max(0px, (100% - var(--maxw)) / 2));
+}
+
+.section.wrap {
+  padding-inline: var(--pad);
+}
+
 .home-hero {
   min-height: calc(100svh - 73px);
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: var(--space-20) 0 var(--space-16);
+  padding-block: var(--space-20) var(--space-16);
   position: relative;
 }
 
@@ -131,4 +144,15 @@
   .work__item { grid-template-columns: 40px 1fr; }
   .work__arrow { display: none; }
   .about { grid-template-columns: 1fr; gap: var(--space-10); }
+}
+
+@media (max-width: 720px) {
+  .c-nav { flex-wrap: wrap; row-gap: var(--space-2); padding-block: var(--space-3); }
+  .c-nav__links {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--space-2);
+  }
+  .c-nav__links .c-nav__link { letter-spacing: .08em; white-space: nowrap; }
 }
