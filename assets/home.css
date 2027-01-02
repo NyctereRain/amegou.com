@@ -19,24 +19,6 @@
   margin: var(--space-6) 0 0;
 }
 
-.home-hero__tagline {
-  margin-top: var(--space-8);
-  max-width: 34ch;
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: clamp(1.15rem, 2vw, 1.6rem);
-  line-height: 1.5;
-  color: var(--ink-soft);
-}
-
-.home-hero__meta {
-  margin-top: var(--space-10);
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-6) var(--space-10);
-  align-items: baseline;
-}
-
 .home-hero__scroll {
   position: absolute;
   left: 50%;
